@@ -1,0 +1,6 @@
+{
+  "name": "Your Daily Signal",
+  "description": "An ultra-minimalist, sleek Persian daily fortune and vibe-checking tool featuring a glassmorphic Bento Grid dashboard and soulful insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
